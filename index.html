@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Camadas da Terra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="quiz-container" id="quizContainer">
+            <!-- Tela Inicial -->
+            <div class="screen" id="startScreen">
+                <div class="logo-container">
+                    <img src="logo.jpg" alt="Colégio Virgem Imaculada" class="logo">
+                </div>
+                <h2>🔍 Adivinhas das Camadas da Terra</h2>
+                <p class="subtitle">Descubra qual camada está sendo descrita!</p>
+                
+                <div class="difficulty-selector">
+                    <h2>Escolha o nível:</h2>
+                    <button class="btn btn-riddle-facil" onclick="startQuiz('adivinhas-facil')">
+                        <span class="btn-icon">🌱</span>
+                        <span class="btn-text">Fácil</span>
+                    </button>
+                    <button class="btn btn-riddle-medio" onclick="startQuiz('adivinhas-medio')">
+                        <span class="btn-icon">⭐</span>
+                        <span class="btn-text">Médio</span>
+                    </button>
+                    <button class="btn btn-riddle-dificil" onclick="startQuiz('adivinhas-dificil')">
+                        <span class="btn-icon">🧠</span>
+                        <span class="btn-text">Difícil</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tela do Quiz -->
+            <div class="screen hidden" id="quizScreen">
+                <div class="quiz-header">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="quiz-info">
+                        <span class="question-number" id="questionNumber">1 / 10</span>
+                        <span class="difficulty-badge" id="difficultyBadge">Normal</span>
+                    </div>
+                </div>
+
+                <div class="question-container">
+                    <h2 class="question" id="questionText"></h2>
+                </div>
+
+                <div class="answers-container" id="answersContainer">
+                    <!-- Respostas serão inseridas aqui via JavaScript -->
+                </div>
+
+                <div class="quiz-footer">
+                    <button class="btn btn-secondary" onclick="restartQuiz()">Reiniciar</button>
+                    <button class="btn btn-primary hidden" id="nextButton" onclick="nextQuestion()">Próxima</button>
+                </div>
+            </div>
+
+            <!-- Tela de Resultado -->
+            <div class="screen hidden" id="resultScreen">
+                <div class="result-content">
+                    <h1 id="resultTitle">🎉 Parabéns!</h1>
+                    <div class="score-circle">
+                        <div class="score-inner">
+                            <span class="score-number" id="scoreNumber">0</span>
+                            <span class="score-total" id="scoreTotal">/ 10</span>
+                        </div>
+                    </div>
+                    <p class="score-text" id="scoreText"></p>
+                    <div class="result-actions">
+                        <button class="btn btn-primary" onclick="restartQuiz()">Jogar Novamente</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
