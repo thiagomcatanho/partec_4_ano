@@ -55,6 +55,7 @@ body {
 .logo-container {
     margin-bottom: 30px;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
@@ -67,6 +68,14 @@ body {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
+.partec-text {
+    margin-top: 15px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #006B7D;
+    letter-spacing: 2px;
+}
+
 #startScreen h1 {
     color: #667eea;
     font-size: 2.5rem;
@@ -76,7 +85,35 @@ body {
 .subtitle {
     color: #666;
     font-size: 1.1rem;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
+}
+
+.group-info {
+    margin: 40px auto 20px auto;
+    max-width: 800px;
+}
+
+.group-title {
+    color: #333;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.group-members {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.group-members li {
+    color: #555;
+    font-size: 1rem;
+    padding: 0;
 }
 
 .difficulty-selector h2 {
@@ -384,6 +421,37 @@ body {
 .result-actions {
     display: flex;
     justify-content: center;
+    margin-bottom: 30px;
+}
+
+.thanks-section {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid #e0e0e0;
+}
+
+.thanks-message {
+    font-size: 1.3rem;
+    color: #667eea;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.group-info-result {
+    margin-top: 15px;
+}
+
+.group-class {
+    font-size: 1.1rem;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.group-members-result {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.6;
 }
 
 /* Responsividade */
@@ -396,8 +464,41 @@ body {
         max-width: 150px;
     }
 
+    .partec-text {
+        font-size: 2rem;
+    }
+
+    .thanks-message {
+        font-size: 1.1rem;
+    }
+
+    .group-class {
+        font-size: 1rem;
+    }
+
+    .group-members-result {
+        font-size: 0.95rem;
+    }
+
     #startScreen h1 {
         font-size: 2rem;
+    }
+
+    .group-info {
+        margin: 20px auto;
+    }
+
+    .group-title {
+        font-size: 1.1rem;
+    }
+
+    .group-members {
+        gap: 10px;
+    }
+
+    .group-members li {
+        font-size: 0.95rem;
+        padding: 0;
     }
 
     .question {
@@ -449,12 +550,53 @@ body {
         margin-bottom: 20px;
     }
 
+    .partec-text {
+        font-size: 1.8rem;
+        margin-top: 10px;
+    }
+
+    .thanks-section {
+        margin-top: 30px;
+        padding-top: 20px;
+    }
+
+    .thanks-message {
+        font-size: 1rem;
+        margin-bottom: 15px;
+    }
+
+    .group-class {
+        font-size: 0.95rem;
+    }
+
+    .group-members-result {
+        font-size: 0.9rem;
+    }
+
     #startScreen h1 {
         font-size: 1.8rem;
     }
 
     .subtitle {
         font-size: 1rem;
+    }
+
+    .group-info {
+        margin: 15px auto;
+    }
+
+    .group-title {
+        font-size: 1rem;
+        margin-bottom: 12px;
+    }
+
+    .group-members {
+        gap: 8px;
+    }
+
+    .group-members li {
+        font-size: 0.9rem;
+        padding: 0;
     }
 
     .question {
